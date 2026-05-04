@@ -1,0 +1,13 @@
+{
+  "name": "telegram-bot-otp",
+  "version": "1.0.0",
+  "description": "Telegram bot untuk OTP otomatis",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.56.0",
+    "node-fetch": "^2.6.7"
+  }
+}
